@@ -1,5 +1,3 @@
-// Тут пиши JavaScript свого домашнього завдання.
-// Додаткові модулі створюй поруч у src/ і імпортуй їх сюди:
 import { PREP_TIME } from './menu.js';
 const form = document.querySelector('.form');
 const orderLog = document.querySelector('.order-log');
